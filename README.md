@@ -49,7 +49,8 @@ The **Vehicle Management System** is a Java console application built to demonst
 ## D. Screenshots
 
 ### Program Output
-![Program Output](docs/screenshots/output.png)
+![Program Output](output.png)
+
 
 *(Optional: If you add a UML diagram, uncomment the line below)*
 <!-- ![UML Diagram](docs/uml-diagram.png) -->
